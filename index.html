@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Validacion de Formulario por Juan Jose Paz</title>
+    <!-- integracion CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="registrationform">
+
+        <h2>Formulario de registro</h2>
+
+        <form id="form" novalidate>
+
+            <label for="name">Nombre:</label>
+            <input type="text" name="name" id="name" minlength="3" required autocomplete="off">
+            <div class="failure" id="failureName"></div>
+            <br>
+
+            <label for="lastname">Apellido:</label>
+            <input type="text" name="lastname" id="lastname" minlength="3" required autocomplete="off">
+            <div class="failure" id="failureLastname"></div>
+            <br>
+
+            <label for="id">Nro. de documento</label>
+            <input type="number" name="id" id="id" minlength="8" required autocomplete="off">
+            <div class="failure" id="failureId"></div>
+            <br>
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required autocomplete="off">
+            <div class="failure" id="failureEmail"></div>
+            <br>
+
+            <label for="age">Edad:</label>
+            <input type="number" name="age" id="age" minlength="2" required>
+            <div class="failure" id="failureAge"></div>
+            <br>
+
+            <label for="activity">Actividad</label>
+            <select name="activity" id="activity" required>
+                <option value="">Seleccione...</option>
+                <option value="Tecnologia">Tecnologia</option>
+                <option value="Programacion">Programacion</option>
+                <option value="Inteligencia Artificial">Inteligencia Artificial</option>
+                <option value="Automatizacion">Automatizacion</option>
+                <option value="Sistemas">Sistemas</option>
+                <option value="Educacion">Educacion</option>
+            </select>
+            <div class="failure" id="failureActivity"></div>
+            <br>
+
+            <label for="education">Nivel educativo</label>
+            <select name="education" id="education" required>
+                <option value="">Seleccione...</option>
+                <option value="Secundario">Secundario</option>
+                <option value="Terciario">Terciario</option>
+                <option value="Universitario">Universitario</option>
+                <option value="Universitario incompleto">Universitario incompleto</option>
+                <option value="Posgrado">Posgrado</option>
+            </select>
+            <div class="failure" id="failureEducation"></div>
+            <br>
+
+            <label class="inline">
+                <input type="checkbox" name="terms" id="terms" required>
+                Acepto los terminos y condiciones.
+            </label>
+            <div class="failure" id="failureTerms"></div>
+            <br>
+
+            <label class="inline">Me gustaria recibir notificaciones sobre:</label><br>
+            <input type="checkbox" name="publicity" id="offers" value="ofertas">
+            <label class="inline" for="offers">Ofertas</label>
+            <input type="checkbox" name="publicity" id="news" value="novedades">
+            <label class="inline" for="news">Novedades</label>
+            <div class="failure" id="failurepublicity"></div>
+            <br>
+
+            <input type="submit" value="Registrate ahora">
+
+        </form>
+
+    </div>
+
+    <!-- integracion JabaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

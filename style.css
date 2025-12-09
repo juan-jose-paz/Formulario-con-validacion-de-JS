@@ -1,0 +1,63 @@
+body {
+    background-color: #edede0;
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+#registrationform {
+    background-color: #e2d3a9;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 10px;
+    box-shadow: 1px 1px 8px #d68488;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+label.inline {
+    display: inline-block;
+}
+
+input, select {
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+input [type="checkbox"] {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"] {
+    width: 100%;
+}
+
+input[type="submit"] {
+    background-color: #819745c9;
+    color: #e7e6e9;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: .5s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #819745;
+    border: 2px #16270f;
+}
+
+.failure {
+    color: #b00220;
+    font-size: 11px;
+}
